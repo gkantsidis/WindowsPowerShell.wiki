@@ -4,12 +4,12 @@ The scripts enable Emacs-style bindings.
 Some useful key bindings to have in mind:
 
 Key Binding          | Description
----------------------|----------------------------------------------------------------------------
+---------------------|------------------------------------------------------------------------------------
 Alt+D                | Delete current word
 Shift+Alt+B          | Select word backwards
 Shift+Alt+F          | Select word forwards
 Alt+(                | Put parenthesis around line, or selection (if there is something selected)
-                     | (cmder binds that to a task; you may consider removing the binding)
+                     | (cmder binds the same keys to the 9th task; you may consider removing the binding)
 Ctrl+Q               | Tab complete next (similar to default)
 Ctrl+Shift+Q         | Tab complete previous (similar to default tab)
 Alt+'                | Toggle comments on the argument under the cursor
