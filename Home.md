@@ -1,5 +1,4 @@
 **Welcome to the Windows PowerShell profile wiki!**
 
-Some interesting links from here:
+For more detailed descriptions of the customizations follow the links below:
 - [Key bindings](https://github.com/gkantsidis/WindowsPowerShell/wiki/KeyBindings)
-
