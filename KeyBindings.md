@@ -1,5 +1,3 @@
-** Key Bindings **
-
 The scripts enable Emacs-style bindings.
 Some useful key bindings to have in mind:
 
