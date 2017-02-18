@@ -21,6 +21,8 @@ Alt+j                | Show the directory marks
 F7                   | Command history
 F1                   | Command help
 
+To delete an entire selection, use `Del` and not `Backspace`.
+
 To see the complete list of bindings use:
 ```
 Get-PSReadLineKeyHandler       
