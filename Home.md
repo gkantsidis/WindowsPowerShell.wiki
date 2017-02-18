@@ -4,3 +4,4 @@ For more detailed descriptions of the customizations follow the links below:
 - [Key bindings](https://github.com/gkantsidis/WindowsPowerShell/wiki/KeyBindings):
   These are done using [PSReadLine](https://www.powershellgallery.com/packages/PSReadline),
   [source code](https://github.com/lzybkr/PSReadLine).
+
