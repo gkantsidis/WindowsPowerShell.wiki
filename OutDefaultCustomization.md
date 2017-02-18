@@ -1,6 +1,6 @@
 # Formatting default output
 
-The script apply a few customizations to the default output stream. For example, the `dir` command will report the sizes of the files in a more human friendly way, and it will also color the rows based on the extension of the filename. The implementation is in file `set-file-colors.ps1`. This may be an interesting example of adding a new wrapper over the command `Out-Default`.
+The scripts apply a few customizations to the default output stream. For example, the `dir` command will report the sizes of the files in a more human friendly way, and it will also color the rows based on the extension of the filename. The implementation is in file `set-file-colors.ps1`. This may be an interesting example of adding a new wrapper over the command `Out-Default`.
 
 I believe that I started this customization following the instructions from [this thread](http://stackoverflow.com/questions/9406434/powershell-properly-coloring-get-childitem-output-once-and-for-all).
 
