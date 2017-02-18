@@ -18,3 +18,9 @@ Ctrl+Shift+j <key>   | Mark current directory and assign it to key <key> (simila
 Ctrl+j <key>         | Change back to directory assigned to key <key>
 Alt+j                | Show the directory marks
 F7                   | Command history
+F1                   | Command help
+
+To see the complete list of bindings use:
+```
+Get-PSReadLineKeyHandler       
+```
