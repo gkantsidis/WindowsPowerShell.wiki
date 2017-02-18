@@ -5,6 +5,7 @@ Some useful key bindings to have in mind:
 
 Key Binding          | Description
 ---------------------|----------------------------------------------------------------------------
+Alt+D                | Delete current word
 Shift+Alt+B          | Select word backwards
 Shift+Alt+F          | Select word forwards
 Alt+(                | Put parenthesis around line, or selection (if there is something selected)
