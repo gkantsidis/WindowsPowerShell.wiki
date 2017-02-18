@@ -26,4 +26,5 @@ Information about external modules:
   new VS "15" makes a number of changes that makes discovery of the installation path different. This module needs
   some serious work.
 
+There are more interesting modules. You can check for them by invoking `.\extras.ps1` from the repo's root.
 
